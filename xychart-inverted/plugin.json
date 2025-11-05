@@ -1,0 +1,25 @@
+{
+  "type": "panel",
+  "name": "XY Chart Inverted",
+  "id": "xychart-inverted",
+
+  "info": {
+    "description": "XY Chart with inverted axes - X axis is vertical and Y axis is horizontal. Supports arbitrary X vs Y in a graph to visualize the relationship between two variables with swapped orientation.",
+    "keywords": ["scatter", "plot", "inverted", "rotated", "xy", "yx"],
+    "author": {
+      "name": "Custom Plugin",
+      "url": "https://grafana.com"
+    },
+    "logos": {
+      "small": "img/icn-xychart.svg",
+      "large": "img/icn-xychart.svg"
+    },
+    "links": [
+      { "name": "Raise issue", "url": "https://github.com/grafana/grafana/issues/new" },
+      {
+        "name": "Documentation",
+        "url": "https://grafana.com/docs/grafana/latest/panels-visualizations/visualizations/xy-chart/"
+      }
+    ]
+  }
+}
